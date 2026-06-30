@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Balkishan – Computer Science Student & Full-Stack Developer. Portfolio showcasing projects, skills, and experience." />
+  <meta name="keywords" content="portfolio, developer, web developer, computer science, full stack" />
+  <meta name="author" content="Balkishan" />
+  <meta property="og:title" content="Balkishan | Developer Portfolio" />
+  <meta property="og:description" content="Computer Science Student & Full-Stack Developer" />
+  <meta property="og:type" content="website" />
+  <title>Balkishan | Developer Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="loader-logo">&lt;BK /&gt;</div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress-bar" id="scrollProgress"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">&lt;BK /&gt;</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-mesh"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="hero-container">
+      <div class="hero-text reveal">
+        <span class="hero-eyebrow">👋 Welcome to my portfolio</span>
+        <h1 class="hero-name">Balkishan</h1>
+        <div class="hero-role">
+          <span class="role-prefix">I'm a&nbsp;</span>
+          <span class="typewriter" id="typewriter"></span>
+        </div>
+        <p class="hero-bio">
+          Building digital experiences with clean code and creative thinking.
+          Passionate about turning ideas into elegant, performant web applications.
+        </p>
+        <div class="hero-cta">
+          <a href="resume/resume.pdf" download class="btn btn-primary">
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-paper-plane"></i> Contact Me
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num" data-target="10">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-target="2">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Years Learning</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image reveal-right">
+        <div class="image-frame">
+          <div class="image-glow"></div>
+          <div class="profile-placeholder">
+            <i class="fas fa-user"></i>
+          </div>
+          <div class="image-ring ring-1"></div>
+          <div class="image-ring ring-2"></div>
+        </div>
+        <div class="floating-badge badge-1">
+          <i class="fas fa-code"></i> Full-Stack Dev
+        </div>
+        <div class="floating-badge badge-2">
+          <i class="fas fa-graduation-cap"></i> CS Student
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down">
+      <div class="mouse"><div class="wheel"></div></div>
+      <span>Scroll Down</span>
+    </a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Get to know me</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrap reveal">
+          <div class="about-image-card">
+            <div class="about-profile-img">
+              <i class="fas fa-user"></i>
+            </div>
+            <div class="about-image-accent"></div>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <h3 class="about-greeting">Who Am I?</h3>
+          <p class="about-text">
+            I'm <strong>Balkishan</strong>, a Computer Science student with a passion for building
+            full-stack web applications and solving real-world problems with code. I enjoy
+            working across the entire development stack — from crafting intuitive frontends to
+            architecting robust backends.
+          </p>
+          <p class="about-text">
+            My journey started with curiosity about how websites work, which evolved into
+            a deep interest in software engineering, data analytics, and AI-driven tools.
+            I've built projects ranging from personal finance trackers to AI-powered study planners.
+          </p>
+
+          <div class="about-cards">
+            <div class="info-card">
+              <i class="fas fa-graduation-cap"></i>
+              <div>
+                <h4>Education</h4>
+                <p>B.Tech in Computer Science</p>
+                <span>2022 – 2026 (Expected)</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Location</h4>
+                <p>Mumbai, Maharashtra</p>
+                <span>India</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="fas fa-briefcase"></i>
+              <div>
+                <h4>Objective</h4>
+                <p>Seeking internships in</p>
+                <span>Full-Stack / Data Analytics</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="fas fa-heart"></i>
+              <div>
+                <h4>Interests</h4>
+                <p>Open Source, AI/ML</p>
+                <span>Problem Solving, Music</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="skills section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">What I work with</span>
+        <h2 class="section-title">Skills & Technologies</h2>
+      </div>
+      <div class="skills-layout">
+        <div class="skills-bars reveal">
+          <h3 class="skills-subtitle">Proficiency</h3>
+          <div class="skill-bar-group">
+            <div class="skill-bar-item" data-skill="HTML5" data-pct="92">
+              <div class="skill-bar-header">
+                <span><i class="fab fa-html5"></i> HTML5</span><span class="pct-label">92%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--pct:92%"></div></div>
+            </div>
+            <div class="skill-bar-item" data-skill="CSS3" data-pct="85">
+              <div class="skill-bar-header">
+                <span><i class="fab fa-css3-alt"></i> CSS3</span><span class="pct-label">85%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--pct:85%"></div></div>
+            </div>
+            <div class="skill-bar-item" data-skill="JavaScript" data-pct="78">
+              <div class="skill-bar-header">
+                <span><i class="fab fa-js-square"></i> JavaScript</span><span class="pct-label">78%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--pct:78%"></div></div>
+            </div>
+            <div class="skill-bar-item" data-skill="Python" data-pct="70">
+              <div class="skill-bar-header">
+                <span><i class="fab fa-python"></i> Python</span><span class="pct-label">70%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--pct:70%"></div></div>
+            </div>
+            <div class="skill-bar-item" data-skill="C / C++" data-pct="72">
+              <div class="skill-bar-header">
+                <span><i class="fas fa-terminal"></i> C / C++</span><span class="pct-label">72%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--pct:72%"></div></div>
+            </div>
+            <div class="skill-bar-item" data-skill="Git & GitHub" data-pct="80">
+              <div class="skill-bar-header">
+                <span><i class="fab fa-git-alt"></i> Git & GitHub</span><span class="pct-label">80%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--pct:80%"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-cards reveal-right">
+          <h3 class="skills-subtitle">Technologies</h3>
+          <div class="skill-cards-grid">
+            <div class="skill-card">
+              <i class="fab fa-html5" style="color:#E44D26"></i>
+              <span>HTML5</span>
+            </div>
+            <div class="skill-card">
+              <i class="fab fa-css3-alt" style="color:#264DE4"></i>
+              <span>CSS3</span>
+            </div>
+            <div class="skill-card">
+              <i class="fab fa-js-square" style="color:#F7DF1E"></i>
+              <span>JavaScript</span>
+            </div>
+            <div class="skill-card">
+              <i class="fab fa-python" style="color:#4B8BBE"></i>
+              <span>Python</span>
+            </div>
+            <div class="skill-card">
+              <i class="fas fa-terminal" style="color:#7C3AED"></i>
+              <span>C / C++</span>
+            </div>
+            <div class="skill-card">
+              <i class="fab fa-git-alt" style="color:#F05032"></i>
+              <span>Git</span>
+            </div>
+            <div class="skill-card">
+              <i class="fab fa-github" style="color:#fff"></i>
+              <span>GitHub</span>
+            </div>
+            <div class="skill-card">
+              <i class="fas fa-mobile-alt" style="color:#06B6D4"></i>
+              <span>Responsive</span>
+            </div>
+            <div class="skill-card">
+              <i class="fas fa-database" style="color:#47A248"></i>
+              <span>SQL</span>
+            </div>
+            <div class="skill-card">
+              <i class="fab fa-node-js" style="color:#68A063"></i>
+              <span>Node.js</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">What I've built</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card reveal">
+          <div class="project-image">
+            <div class="project-img-placeholder">
+              <i class="fas fa-wallet"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="https://github.com/Makemoney-dev" class="overlay-btn outline" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">FastAPI</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">SQL Server</span>
+            </div>
+            <h3 class="project-title">FinTrack – Finance Tracker</h3>
+            <p class="project-desc">
+              A full-stack personal finance tracker with JWT authentication, Chart.js visualizations,
+              dark mode, budget tracking, savings goals, and an AI insights panel. Built with FastAPI and SQL Server.
+            </p>
+            <div class="project-footer">
+              <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Demo</a>
+              <a href="https://github.com/Makemoney-dev" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card reveal">
+          <div class="project-image">
+            <div class="project-img-placeholder" style="--ph-color:#06B6D4">
+              <i class="fas fa-brain"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="https://github.com/Makemoney-dev/Ai-study-planner-system" class="overlay-btn outline" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Groq AI</span>
+            </div>
+            <h3 class="project-title">AI Study Planner</h3>
+            <p class="project-desc">
+              An intelligent study planning system powered by Groq's LLaMA AI. Features
+              per-subject module input, difficulty-based scheduling, alarm system, and
+              adaptive study recommendations.
+            </p>
+            <div class="project-footer">
+              <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Demo</a>
+              <a href="https://github.com/Makemoney-dev/Ai-study-planner-system" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card reveal">
+          <div class="project-image">
+            <div class="project-img-placeholder" style="--ph-color:#10B981">
+              <i class="fas fa-chart-bar"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="https://github.com/Makemoney-dev" class="overlay-btn outline" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">XGBoost</span>
+              <span class="tag">SHAP</span>
+            </div>
+            <h3 class="project-title">Credit Delinquency Predictor</h3>
+            <p class="project-desc">
+              An ML pipeline for Tata iQ (Forage) analyzing credit risk.
+              Includes EDA, feature engineering, XGBoost modeling with SHAP-based
+              explainability for transparent decision-making.
+            </p>
+            <div class="project-footer">
+              <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Demo</a>
+              <a href="https://github.com/Makemoney-dev" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card reveal">
+          <div class="project-image">
+            <div class="project-img-placeholder" style="--ph-color:#F59E0B">
+              <i class="fas fa-industry"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="https://github.com/Makemoney-dev" class="overlay-btn outline" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">Excel</span>
+              <span class="tag">IoT Analytics</span>
+              <span class="tag">Data Viz</span>
+            </div>
+            <h3 class="project-title">Daikibo IoT Telemetry Analysis</h3>
+            <p class="project-desc">
+              Industrial IoT telemetry analysis for Daikibo Manufacturing.
+              Calculated machine downtime by factory and device type, built
+              equality classification model in Excel.
+            </p>
+            <div class="project-footer">
+              <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Demo</a>
+              <a href="https://github.com/Makemoney-dev" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="projects-more reveal">
+        <a href="https://github.com/Makemoney-dev" target="_blank" class="btn btn-outline">
+          <i class="fab fa-github"></i> View All on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESUME ===== -->
+  <section id="resume" class="resume-section section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">My experience</span>
+        <h2 class="section-title">Resume</h2>
+      </div>
+      <div class="resume-grid">
+        <div class="resume-col reveal">
+          <h3 class="resume-col-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2022 – 2026</span>
+                <h4>B.Tech – Computer Science</h4>
+                <p>University of Mumbai</p>
+                <span class="timeline-tag">CGPA: 8.2</span>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2020 – 2022</span>
+                <h4>Higher Secondary (PCM + CS)</h4>
+                <p>Maharashtra State Board</p>
+                <span class="timeline-tag">85.6%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="resume-col reveal">
+          <h3 class="resume-col-title"><i class="fas fa-briefcase"></i> Experience</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2024</span>
+                <h4>Data Analytics – Tata iQ</h4>
+                <p>Forage Virtual Experience</p>
+                <span class="timeline-tag">EDA · ML · Reporting</span>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2024</span>
+                <h4>IoT Telemetry Analysis</h4>
+                <p>Daikibo – Forage Program</p>
+                <span class="timeline-tag">Excel · Analytics</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="resume-col reveal">
+          <h3 class="resume-col-title"><i class="fas fa-certificate"></i> Certifications</h3>
+          <div class="cert-cards">
+            <div class="cert-card">
+              <i class="fab fa-python"></i>
+              <div>
+                <h4>Python for Data Science</h4>
+                <span>Coursera</span>
+              </div>
+            </div>
+            <div class="cert-card">
+              <i class="fas fa-robot"></i>
+              <div>
+                <h4>Machine Learning Basics</h4>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="cert-card">
+              <i class="fas fa-globe"></i>
+              <div>
+                <h4>Responsive Web Design</h4>
+                <span>freeCodeCamp</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="resume-download reveal">
+        <div class="resume-preview-card">
+          <div class="resume-icon"><i class="fas fa-file-pdf"></i></div>
+          <div class="resume-info">
+            <h3>My Resume</h3>
+            <p>PDF · Last updated June 2026</p>
+          </div>
+          <a href="resume/resume.pdf" download class="btn btn-primary">
+            <i class="fas fa-download"></i> Download PDF
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Let's talk</span>
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Let's build something together</h3>
+          <p>
+            I'm currently open to internship opportunities, freelance projects, and
+            collaborations. Whether you have a question or just want to say hi — my inbox
+            is always open!
+          </p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span>Email</span>
+                <a href="mailto:balkishan@example.com">balkishan@example.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span>Phone</span>
+                <a href="tel:+919876543210">+91 98765 43210</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span>Location</span>
+                <p>Mumbai, Maharashtra, India</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="https://github.com/Makemoney-dev" target="_blank" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" target="_blank" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" target="_blank" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="mailto:balkishan@example.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal-right" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <div class="input-wrap">
+              <i class="fas fa-user"></i>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <div class="input-wrap">
+              <i class="fas fa-envelope"></i>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <div class="input-wrap">
+              <i class="fas fa-tag"></i>
+              <input type="text" id="subject" name="subject" placeholder="Internship Inquiry" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <div class="input-wrap textarea-wrap">
+              <i class="fas fa-comment-alt"></i>
+              <textarea id="message" name="message" rows="5" placeholder="Your message here..." required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span><i class="fas fa-paper-plane"></i> Send Message</span>
+            <div class="btn-loader" style="display:none"><i class="fas fa-spinner fa-spin"></i></div>
+          </button>
+          <div class="form-success" id="formSuccess" style="display:none">
+            <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="footer-logo">&lt;BK /&gt;</span>
+        <p>Crafting digital experiences with purpose.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://github.com/Makemoney-dev" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Balkishan. All rights reserved. Built with <i class="fas fa-heart" style="color:#7C3AED"></i> and vanilla JS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Social Panel -->
+  <div class="floating-social">
+    <a href="https://github.com/Makemoney-dev" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+    <a href="#" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+    <a href="mailto:balkishan@example.com" title="Email"><i class="fas fa-envelope"></i></a>
+  </div>
+
+  <!-- Scroll To Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
